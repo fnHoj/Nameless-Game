@@ -1,31 +1,18 @@
-import Game.Levels.HelloWorld
+import Game.Levels.Story
 
-Title "Game Skeleton"
-Introduction
-"
-This is the introduction text of the game.
-"
+Title "无名者史诗"
 
-Conclusion
-"
-This conclusion is shown on the game overview once all worlds are completed.
-"
+Introduction "历史并非由巨人独自书写。更多时候，它是由无数无名者的选择编织而成。"
 
-Info "
-Here you can put additional information about the game. It is accessible
-from the starting through the drop-down menu.
+Conclusion "文明的答案，不在审判，而在延续。"
 
-For example: Game version, Credits, Link to Github and Zulip, etc.
+Info "改编自《文明之鉴：无名者史诗》。"
 
-Use **markdown**.
-"
-
-Languages "en" "de"
+Languages "zh"
 Settings
-CaptionShort "A small template game."
-CaptionLong "You should use this game as a template for your own game and add your own levels. `lean`"
--- Prerequisites "NNG & some Measure Theory"
+CaptionShort "在历史的关键时刻，做出你的选择。"
+CaptionLong "从咸阳宫到敦煌莫高窟，再到星际审判庭，见证一个无名者的抉择如何定义文明。"
 CoverImage "images/cover.png"
 
-/-! Build the game. Show's warnings if it found a problem with your game. -/
+/-! Build the game. Shows warnings if it found a problem with your game. -/
 MakeGame

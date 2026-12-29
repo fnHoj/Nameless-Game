@@ -67,7 +67,7 @@ require "leanprover-community" / mathlib @ git leanVersion
 ```
  -/
 
--- require "leanprover-community" / mathlib @ git leanVersion
+require Nameless from git "https://github.com/fnHoj/Nameless.git" @ "main"
 
 /-!
 # PACKAGE CONFIGURATION

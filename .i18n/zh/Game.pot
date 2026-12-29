@@ -1,0 +1,65 @@
+msgid ""
+msgstr "Project-Id-Version: Game v4.37.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29\n"
+"Last-Translator: \n"
+"Language-Team: none\n"
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-Basepath: ../..\n"
+"X-Poedit-SearchPath-0: ."
+
+#: Game/Levels/Story/L01_Story.lean:10
+msgid "从博物馆的青铜罗盘开始，你将在历史的关键时刻做出选择。"
+msgstr ""
+
+#: Game.lean:14
+msgid "从咸阳宫到敦煌莫高窟，再到星际审判庭，见证一个无名者的抉择如何定义文明。"
+msgstr ""
+
+#: Game/Levels/Story/L01_Story.lean:15
+msgid "你抵达了这段旅程的终点。"
+msgstr ""
+
+#: Game.lean:5
+msgid "历史并非由巨人独自书写。更多时候，它是由无数无名者的选择编织而成。"
+msgstr ""
+
+#: Game/Levels/Story.lean:6
+#: Game.lean:13
+msgid "在历史的关键时刻，做出你的选择。"
+msgstr ""
+
+#: Game.lean:9
+msgid "改编自《文明之鉴：无名者史诗》。"
+msgstr ""
+
+#: Game/Levels/Story/L01_Story.lean:8
+msgid "文明之鉴：无名者史诗"
+msgstr ""
+
+#: Game.lean:7
+msgid "文明的答案，不在审判，而在延续。"
+msgstr ""
+
+#: Game/Levels/Story.lean:4
+#: Game.lean:3
+msgid "无名者史诗"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:4
+msgid "选择选项 A。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:7
+msgid "选择选项 B。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:10
+msgid "选择选项 C。"
+msgstr ""
+
+#: Game/Doc/Tactics.lean:13
+msgid "选择选项 D。"
+msgstr ""

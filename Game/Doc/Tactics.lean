@@ -1,19 +1,14 @@
 import GameApi
+import Nameless
 
-/-- The way to proof reflexivity. -/
-TacticDoc rfl insert "rfl"
+/-- 选择选项 A；亦可作 `a`。 -/
+TacticDoc A
 
-/-- To change the goal using equalities. -/
-TacticDoc rw insert "rw [$,]"
+/-- 选择选项 B；亦可作 `a`。 -/
+TacticDoc B
 
-/-- Can be proven by an existing result. -/
-TacticDoc exact
+/-- 选择选项 C；亦可作 `a`。 -/
+TacticDoc C
 
-/-- Introduce an auxilary result. -/
-TacticDoc «have» insert "have $_ : $+ := by $;"
-
-/-- Assume the premise of an induction. -/
-TacticDoc intro
-
-/-- Use an existing result. -/
-TacticDoc apply
+/-- 选择选项 D；亦可作 `a`。 -/
+TacticDoc D
