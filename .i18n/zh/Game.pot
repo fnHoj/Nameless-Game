@@ -48,18 +48,22 @@ msgstr ""
 msgid "无名者史诗"
 msgstr ""
 
+#. §0: `a`
 #: Game/Doc/Tactics.lean:4
-msgid "选择选项 A。"
+msgid "选择选项 A；亦可作 §0。"
 msgstr ""
 
+#. §0: `b`
 #: Game/Doc/Tactics.lean:7
-msgid "选择选项 B。"
+msgid "选择选项 B；亦可作 §0。"
 msgstr ""
 
+#. §0: `c`
 #: Game/Doc/Tactics.lean:10
-msgid "选择选项 C。"
+msgid "选择选项 C；亦可作 §0。"
 msgstr ""
 
+#. §0: `d`
 #: Game/Doc/Tactics.lean:13
-msgid "选择选项 D。"
+msgid "选择选项 D；亦可作 §0。"
 msgstr ""

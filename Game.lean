@@ -12,7 +12,7 @@ Languages "zh"
 Settings
 CaptionShort "在历史的关键时刻，做出你的选择。"
 CaptionLong "从咸阳宫到敦煌莫高窟，再到星际审判庭，见证一个无名者的抉择如何定义文明。"
-CoverImage "images/cover.png"
+CoverImage "images/cover.webp"
 
 /-! Build the game. Shows warnings if it found a problem with your game. -/
 MakeGame
